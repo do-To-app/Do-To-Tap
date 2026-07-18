@@ -1,22 +1,34 @@
-# Do-To-Tap
-# 📝 నా పనుల జాబితా (My To-Do App)
+# Do-To-Tap Coding Training App
 
-ఇది నా మొదటి వెబ్ అప్లికేషన్. దీని ద్వారా మనం రోజువారీ చేసుకోవాల్సిన పనులను ఒక లిస్ట్ లాగా రాసుకోవచ్చు.
+Do-To-Tap is now a free beginner coding training app. It explains the full learning path from first step to last step with easy English and Telugu guidance.
 
-## ✨ ఫీచర్లు (Features)
-* **సులభమైన ఇంటర్‌ఫేస్:** చూడటానికి చాలా అందంగా ఉంటుంది.
-* **Add Task:** కొత్త పనులను యాడ్ చేయవచ్చు.
-* **Delete Task:** పని పూర్తయ్యాక దాన్ని తొలగించవచ్చు.
-* **Mobile Friendly:** మొబైల్‌లో కూడా చక్కగా పనిచేస్తుంది.
+## Features
 
-## 🛠️ వాడిన టెక్నాలజీలు (Technologies Used)
-* HTML5
-* CSS3 (Styling కోసం)
-* JavaScript (Logic కోసం)
+- Glassy home screen with a floating navigation bar.
+- Step-by-step coding roadmap for computer basics, HTML, CSS, JavaScript, backend, database, debugging, and deployment.
+- Telugu explanations for how to write code and why each step matters.
+- Clean-code rules for naming, functions, secrets, console checks, comments, and Git commits.
+- Database connection guide that explains frontend → API → database data flow.
+- AI-agent style code checker that lets users paste code and receive beginner-friendly bug suggestions.
 
-## 🚀 లైవ్ డెమో (Live Demo)
-మీరు నా యాప్‌ను ఇక్కడ చూడవచ్చు:
-[ఇక్కడ మీ GitHub Pages లింక్ పేస్ట్ చేయండి]
+## Telugu guide
 
----
-తయారు చేసిన వారు: [మీ పేరు]
+1. `npm install` run chesi dependencies install cheyandi.
+2. `npm run start` run chesi browser lo app open cheyandi.
+3. Roadmap section lo first step nundi last step varaku practice cheyandi.
+4. AI Lab lo code paste chesi `Run AI Bug Check` click cheyandi.
+5. Database connect cheyali ante secret keys frontend lo pettakandi. Backend API route create chesi `.env` lo database URL store cheyandi.
+6. Deploy cheyadaniki mundu `npm run build` run chesi errors levu ani check cheyandi.
+
+## Local development
+
+```bash
+npm install
+npm run start
+```
+
+## Production build
+
+```bash
+npm run build
+```
