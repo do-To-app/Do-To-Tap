@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="te">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Free coding training app with Telugu explanations, database steps, and AI bug checker." />
+    <title>Do-To-Tap Coding Training</title>
+    <link rel="stylesheet" href="src/styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-one"></div>
+    <div class="bg-orb orb-two"></div>
+
+    <header class="hero" id="home">
+      <nav class="floating-bar" aria-label="Primary navigation">
+        <a href="#home">Home</a>
+        <a href="#roadmap">Steps</a>
+        <a href="#rules">Rules</a>
+        <a href="#database">Database</a>
+        <a href="#ai-lab">AI Lab</a>
+      </nav>
+
+      <section class="hero-card glass-card">
+        <p class="eyebrow">Free • Beginner Friendly • Telugu + English</p>
+        <h1>Learn coding from first step to last step.</h1>
+        <p class="hero-copy">
+          HTML, CSS, JavaScript, database connection, debugging, and AI-agent style code review
+          anni oka easy training app lo nerchukondi.
+        </p>
+        <div class="hero-actions">
+          <a class="primary-btn" href="#roadmap">Start Learning</a>
+          <a class="secondary-btn" href="#ai-lab">Check Code Bugs</a>
+        </div>
+      </section>
+    </header>
+
+    <main>
+      <section class="section" id="roadmap">
+        <div class="section-heading">
+          <p class="eyebrow">Step-by-step roadmap</p>
+          <h2>First to last easy coding methods</h2>
+          <p>ప్రతి step లో “ఏం రాయాలి?” మరియు “ఎందుకు రాయాలి?” అనే Telugu explanation ఉంటుంది.</p>
+        </div>
+        <div class="timeline" id="lessonTimeline"></div>
+      </section>
+
+      <section class="section split" id="rules">
+        <article class="glass-card">
+          <p class="eyebrow">Code rules</p>
+          <h2>Clean code ela rayali?</h2>
+          <ul class="check-list" id="ruleList"></ul>
+        </article>
+        <article class="glass-card code-card">
+          <p class="eyebrow">Example</p>
+          <h3>Good JavaScript method</h3>
+          <pre><code>function addTask(title) {
+  const cleanTitle = title.trim();
+
+  if (!cleanTitle) {
+    return "Task name kavali";
+  }
+
+  return {
+    id: crypto.randomUUID(),
+    title: cleanTitle,
+    done: false,
+  };
+}</code></pre>
+        </article>
+      </section>
+
+      <section class="section" id="database">
+        <div class="section-heading">
+          <p class="eyebrow">Database connection</p>
+          <h2>App ni database ki ela connect cheyali?</h2>
+          <p>Frontend nundi backend/API ki data pampadam, save cheyadam, read cheyadam easy Telugu steps.</p>
+        </div>
+        <div class="database-grid" id="databaseSteps"></div>
+      </section>
+
+      <section class="section split" id="ai-lab">
+        <article class="glass-card">
+          <p class="eyebrow">AI agent lab</p>
+          <h2>Paste code. AI bugs cheptundi.</h2>
+          <p>Idi browser lo run ayye beginner-friendly static checker. Real AI API connect cheyadaniki guide kuda undi.</p>
+          <label for="codeInput">Your code</label>
+          <textarea id="codeInput" spellcheck="false">function hello(name) {
+console.log("Hello " + name)
+}</textarea>
+          <button class="primary-btn full" id="checkCodeBtn">Run AI Bug Check</button>
+        </article>
+        <article class="glass-card results-card">
+          <p class="eyebrow">Result</p>
+          <h3>Bug report / సూచనలు</h3>
+          <div id="bugResults" class="bug-results">Code paste chesi button click cheyandi.</div>
+        </article>
+      </section>
+
+      <section class="section glass-card guide-card">
+        <p class="eyebrow">Run locally</p>
+        <h2>User code ela run/check cheyali?</h2>
+        <ol>
+          <li><strong>Install:</strong> <code>npm install</code></li>
+          <li><strong>Run app:</strong> <code>npm run start</code></li>
+          <li><strong>Build check:</strong> <code>npm run build</code></li>
+          <li><strong>AI API:</strong> Backend route create chesi secret key server lo matrame use cheyali.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer>
+      <p>Do-To-Tap Coding Training • Practice daily, debug calmly, ship proudly.</p>
+    </footer>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>

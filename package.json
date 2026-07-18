@@ -1,0 +1,17 @@
+{
+  "name": "do-to-tap-coding-trainer",
+  "version": "1.0.0",
+  "description": "Free coding training app with Telugu guidance, glass UI, database lessons, and AI code checks.",
+  "main": "index.html",
+  "scripts": {
+    "start": "vite --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview --host 0.0.0.0"
+  },
+  "keywords": ["coding", "training", "telugu", "ai", "javascript"],
+  "author": "Do-To-Tap",
+  "license": "MIT",
+  "devDependencies": {
+    "vite": "latest"
+  }
+}
